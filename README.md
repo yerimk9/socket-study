@@ -79,3 +79,8 @@
 - io.emit(...) → 모든 클라이언트에게 보내기
 - socket.emit(...) -> 메시지를 전송한 클라이언트에게만 메시지를 전송
 - io.to(room).emit(...) → 특정 방에만 보내기
+
+### broadcast 플래그
+
+- 누군가 접속하면 "그 사람"을 제외한 모든 클라이언트에게 이벤트 전송
+  ex: socket.broadcast.emit('hi');

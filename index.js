@@ -23,7 +23,7 @@ io.on("connection", (socket) => {
   console.log("유저 접속");
 
   socket.on("chat message", (msg) => {
-    console.log("message: ", msg);
+    io.emit("chat message", msg);
   });
 });
 
