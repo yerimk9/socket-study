@@ -1,0 +1,9 @@
+{
+  "name": "socket-study",
+  "version": "0.0.1",
+  "description": "socket.io study",
+  "type": "module",
+  "dependencies": {
+    "express": "^4.22.1"
+  }
+}
